@@ -15,9 +15,9 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NT288WP4YR');</script>
 <script>window.addEventListener('load',function(){var s=document.createElement('script');s.async=true;s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7352879981287034';s.crossOrigin='anonymous';document.head.appendChild(s);});</script>
 <title>Contact PDFSnap — Support & Feedback</title>
-<meta name="description" content="Contact the PDFSnap team. Report a bug, request a feature, or ask a question. We respond within 48 hours."/>
+<meta name="description" content="Contact PDFSnap. Report a bug, request a feature, or ask a question. Replies within 48 hours."/>
 <meta content="Contact PDFSnap — Support & Feedback" property="og:title"/>
-<meta content="Get in touch with the PDFSnap team. Report a bug, suggest a feature, or ask a question. We read every message." property="og:description"/>
+<meta content="Get in touch with PDFSnap. Report a bug, suggest a feature, or ask a question. Every message is read." property="og:description"/>
 <meta content="https://pdfsnapai.com/contact.html" property="og:url"/>
 <meta content="website" property="og:type"/>
 <meta content="https://pdfsnapai.com/android-chrome-512x512.png" property="og:image"/>
@@ -25,7 +25,7 @@
 <meta content="512" property="og:image:height"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Contact PDFSnap — Support & Feedback" name="twitter:title"/>
-<meta content="Get in touch with the PDFSnap team. Report a bug, suggest a feature, or ask a question. We read every message." name="twitter:description"/>
+<meta content="Get in touch with PDFSnap. Report a bug, suggest a feature, or ask a question. Every message is read." name="twitter:description"/>
 <link rel="canonical" href="https://pdfsnapai.com/contact.html"/>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -104,7 +104,7 @@ body.dark nav{background:rgba(18,16,14,.97)}
       "@id": "https://pdfsnapai.com/contact.html#webpage",
       "url": "https://pdfsnapai.com/contact.html",
       "name": "Contact PDFSnap — Support & Feedback",
-      "description": "Contact the PDFSnap team. Report a bug, request a feature, or ask a question. We respond within 48 hours.",
+      "description": "Contact PDFSnap. Report a bug, request a feature, or ask a question. Replies within 48 hours.",
       "inLanguage": "en-US",
       "isPartOf": {
         "@type": "WebSite",
@@ -161,7 +161,7 @@ body{overflow-x:clip}
   <div class="page-hero">
     <div class="eyebrow">💬 Say Hello</div>
     <h1>Contact <span>Us</span></h1>
-    <p>Found a bug? Have an idea for a new tool? Just want to say hi? We read every single message and reply within 48 hours.</p>
+    <p>Found a bug? Have an idea for a new tool? Just want to say hi? I read every single message and aim to reply within 48 hours.</p>
   </div>
 
   <div class="info-cards" style="grid-template-columns:repeat(2,1fr)">
@@ -178,7 +178,7 @@ body{overflow-x:clip}
     <div class="info-card">
       <div class="info-icon">🌟</div>
       <div class="info-title">Developer</div>
-      <div class="info-val">Kazuto</div>
+      <div class="info-val">Mohammad Armaan</div>
     </div>
     <div class="info-card">
       <div class="info-icon">⚡</div>
@@ -190,7 +190,7 @@ body{overflow-x:clip}
   <div class="card" style="margin-bottom:1.5rem">
     <h2 style="margin-bottom:.9rem">📍 Our Address</h2>
     <p style="color:var(--mut);font-size:.9rem;line-height:2;margin:0">
-      <strong style="color:var(--txt)">Kazuto</strong> &mdash; Founder, PDFSnap<br/>
+      <strong style="color:var(--txt)">Mohammad Armaan</strong> &mdash; Founder &amp; Developer, PDFSnap<br/>
       Himachal Pradesh, India<br/>
       <a href="mailto:pdfsnap.tools@gmail.com" style="color:var(--acc)">pdfsnap.tools@gmail.com</a>
     </p>
@@ -214,7 +214,7 @@ body{overflow-x:clip}
     </div>
     <div class="fg"><label>Message</label><textarea id="cMsg" placeholder="Tell us what's on your mind…"></textarea></div>
     <button class="btn-submit" id="submitBtn" onclick="submitContact()">Send Message 🚀</button>
-    <div class="success-msg" id="successMsg">✅ Message sent! We'll get back to you within 48 hours.</div>
+    <div class="success-msg" id="successMsg">✅ Message sent! I'll get back to you within 48 hours.</div>
     <div class="error-msg" id="errorMsg">❌ Something went wrong. Please try again or email us directly.</div>
   </div>
 </div>
@@ -296,7 +296,7 @@ window.addEventListener('scroll',function(){
         var data = await res.json();
         if(res.ok){
           hideEl(errorEl); showEl(successEl);
-          if(successEl) successEl.textContent = "✅ Message sent! We'll reply within 48 hours.";
+          if(successEl) successEl.textContent = "✅ Message sent! I'll reply within 48 hours.";
           if(form) form.reset();
         } else {
           throw new Error(data.error || "Submission failed");
