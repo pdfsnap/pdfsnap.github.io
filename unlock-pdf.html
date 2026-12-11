@@ -507,7 +507,7 @@ body.dark input,body.dark textarea,body.dark select{background:#12100E;color:#F0
 <h2>More free tools</h2>
 <div class="rel"><a href="protect-pdf.html">🔐 Protect PDF</a><a href="pdf-metadata-editor.html">🏷️ PDF Metadata Editor</a><a href="merge-pdf.html">🗂️ Merge PDF</a><a href="split-pdf.html">✂️ Split PDF</a></div>
 <p class="more">📖 <a href="unlock-password-protected-pdf-free.html">Read the full guide</a></p>
-<p class="more"><a href="/#tools">Browse all 40+ free tools →</a></p>
+<p class="more"><a href="/#tools">Browse all 38 free tools →</a></p>
 </main>
 <div style="display:none" aria-hidden="true"><input id="searchInput"/><div id="toolsGrid"></div><div id="noResults"></div><span id="cnt-all"></span><span id="toolCount"></span></div>
 </div>
@@ -535,22 +535,12 @@ body.dark input,body.dark textarea,body.dark select{background:#12100E;color:#F0
 <div class="auth-tab" id="tabB" onclick="switchTab('signup')">Sign Up</div>
 </div>
 <div class="auth-panel show" id="panelLogin">
-<button class="btn-google" onclick="toast('Google login coming soon!','info')">
-<svg height="16" viewbox="0 0 48 48" width="16"><path d="M24 9.5c3.5 0 6.6 1.2 9 3.2l6.7-6.7C35.7 2.5 30.2 0 24 0 14.7 0 6.7 5.4 2.9 13.3l7.8 6.1C12.5 13 17.8 9.5 24 9.5z" fill="#EA4335"></path><path d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4 6.9-10 6.9-17z" fill="#4285F4"></path><path d="M10.7 28.6A14.8 14.8 0 0 1 9.5 24c0-1.6.3-3.2.8-4.6L2.5 13.3A24 24 0 0 0 0 24c0 3.8.9 7.4 2.5 10.6l8.2-6z" fill="#FBBC05"></path><path d="M24 48c6.2 0 11.4-2 15.2-5.5l-7.5-5.8c-2 1.4-4.6 2.2-7.7 2.2-6.2 0-11.5-4.2-13.3-9.8l-8.2 6C6.7 42.6 14.7 48 24 48z" fill="#34A853"></path></svg>
-        Continue with Google
-      </button>
-<div class="divider">or use email</div>
 <div class="fg"><label>Email</label><input id="lEmail" placeholder="you@example.com" type="email"/></div>
-<div class="fg"><label style="display:flex;justify-content:space-between">Password <span class="forgot-link" onclick="toast('Password reset coming soon!','info')">Forgot?</span></label><input id="lPass" placeholder="Your password" type="password"/></div>
+<div class="fg"><label style="display:flex;justify-content:space-between">Password</label><input id="lPass" placeholder="Your password" type="password"/></div>
 <button class="btn-primary" onclick="doLogin()">Log In</button>
 <div class="auth-switch">No account? <span onclick="switchTab('signup')">Sign up free →</span></div>
 </div>
 <div class="auth-panel" id="panelSignup">
-<button class="btn-google" onclick="toast('Google signup coming soon!','info')">
-<svg height="16" viewbox="0 0 48 48" width="16"><path d="M24 9.5c3.5 0 6.6 1.2 9 3.2l6.7-6.7C35.7 2.5 30.2 0 24 0 14.7 0 6.7 5.4 2.9 13.3l7.8 6.1C12.5 13 17.8 9.5 24 9.5z" fill="#EA4335"></path><path d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4 6.9-10 6.9-17z" fill="#4285F4"></path><path d="M10.7 28.6A14.8 14.8 0 0 1 9.5 24c0-1.6.3-3.2.8-4.6L2.5 13.3A24 24 0 0 0 0 24c0 3.8.9 7.4 2.5 10.6l8.2-6z" fill="#FBBC05"></path><path d="M24 48c6.2 0 11.4-2 15.2-5.5l-7.5-5.8c-2 1.4-4.6 2.2-7.7 2.2-6.2 0-11.5-4.2-13.3-9.8l-8.2 6C6.7 42.6 14.7 48 24 48z" fill="#34A853"></path></svg>
-        Sign up with Google
-      </button>
-<div class="divider">or use email</div>
 <div class="form-row">
 <div class="fg"><label>First Name</label><input id="sFirst" placeholder="John" type="text"/></div>
 <div class="fg"><label>Last Name</label><input id="sLast" placeholder="Doe" type="text"/></div>
@@ -558,6 +548,7 @@ body.dark input,body.dark textarea,body.dark select{background:#12100E;color:#F0
 <div class="fg"><label>Email</label><input id="sEmail" placeholder="you@example.com" type="email"/></div>
 <div class="fg"><label>Password (min 6 chars)</label><input id="sPass" placeholder="Create a password" type="password"/></div>
 <button class="btn-primary" onclick="doSignup()">Create Free Account</button>
+<p style="font-size:.75rem;color:var(--mut);margin-top:.7rem;text-align:center">Your account is stored only in this browser, not on a server.</p>
 <div class="auth-switch">Have an account? <span onclick="switchTab('login')">Log in →</span></div>
 </div>
 </div>

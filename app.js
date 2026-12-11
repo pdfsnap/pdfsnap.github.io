@@ -76,7 +76,6 @@ var TOOLS=[
 {id:'pdf2jpg', cat:'pdf', subcat:'pdf-conv', icon:'🖼️',bg:'rgba(255,140,66,0.12)', badge:'hot', label:'🔥 Popular', name:'PDF to JPG/PNG', desc:'Convert PDF pages to high-quality JPG or PNG images. Set scale and quality.', accept:'.pdf', multi:false, opts:'pdf2jpg'},
 {id:'jpg2pdf', cat:'pdf', subcat:'pdf-conv', icon:'🔄', bg:'rgba(0,184,148,0.1)', badge:'free', label:'Free', name:'Images to PDF', desc:'Combine multiple images into a single PDF. A4/Letter/image size options.', accept:'image/*', multi:true, opts:'jpg2pdf'},
 {id:'watermarkpdf', cat:'pdf', subcat:'pdf-conv', icon:'💧', bg:'rgba(255,77,0,0.1)', badge:'free', label:'Free', name:'Watermark PDF', desc:'Custom text, color, angle, opacity. Apply to all or specific pages.', accept:'.pdf', multi:false, opts:'wmpdf'},
-{id:'imgpdf', cat:'pdf', subcat:'pdf-conv', icon:'📄', bg:'rgba(255,77,143,0.1)', badge:'new', label:'✨ New', name:'Image to PDF', desc:'Convert one or multiple images into a single PDF document.', accept:'image/*', multi:true, opts:'none'},
 {id:'unlockpdf', cat:'pdf', subcat:'pdf-sec', icon:'🔓', bg:'rgba(255,200,0,0.12)', badge:'new', label:'✨ New', name:'Unlock PDF', desc:'Remove copy/print/edit restrictions from PDFs. Works on permission-locked files.', accept:'.pdf', multi:false, opts:'none'},
 {id:'imgcompress', cat:'image', subcat:'img-edit', icon:'🗜️',bg:'rgba(0,184,148,0.12)', badge:'hot', label:'🔥 Popular', name:'Compress Image', desc:'Reduce image file size. Set quality, choose JPG/PNG/WebP output. Batch support.', accept:'image/*', multi:true, opts:'quality'},
 {id:'resize', cat:'image', subcat:'img-edit', icon:'📐', bg:'rgba(77,143,255,0.12)', badge:'free', label:'Free', name:'Resize Image', desc:'Presets for HD/Social Media/Instagram or enter custom dimensions. Batch supported.', accept:'image/*', multi:true, opts:'resize'},
@@ -134,7 +133,7 @@ if(el)el.textContent=counts[k]||0;
 });
 var allEl=document.getElementById('cnt-all');
 if(allEl)allEl.textContent=TOOLS.length;
-if(document.getElementById('toolCount'))document.getElementById('toolCount').textContent=TOOLS.length+'+';
+if(document.getElementById('toolCount'))document.getElementById('toolCount').textContent=TOOLS.length;
 TOOLS.forEach(function(t){
 var card=document.createElement('div');
 card.className='tool-card'+(t.id==='aisum'?' tool-card-ai':'');
